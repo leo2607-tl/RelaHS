@@ -1,0 +1,40 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "homestay-41c7d",
+          "appId": "1:237033085105:android:c408106065f5026ef8aa90",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "homestay-41c7d",
+          "configurations": {
+            "android": "1:237033085105:android:c408106065f5026ef8aa90",
+            "ios": "1:237033085105:ios:e42b64ba70aa0549f8aa90",
+            "macos": "1:237033085105:ios:e42b64ba70aa0549f8aa90",
+            "web": "1:237033085105:web:ee6d6a3b819a2bf8f8aa90",
+            "windows": "1:237033085105:web:cdc446e4df36f3f5f8aa90"
+          }
+        }
+      }
+    }
+  },
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "default",
+      "ignore": [
+        "node_modules",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log",
+        "*.local"
+      ],
+      "predeploy": [
+      ]
+    }
+  ]
+}

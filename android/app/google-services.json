@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "237033085105",
+    "project_id": "homestay-41c7d",
+    "storage_bucket": "homestay-41c7d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:237033085105:android:c408106065f5026ef8aa90",
+        "android_client_info": {
+          "package_name": "com.example.homestay"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA81bIFaIYht-Z9z1SPTVpwMM2YuJb5Fog"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
